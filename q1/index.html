@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Quarterly Earnings Report</title>
+  <link rel="stylesheet" href="dist/reveal.css">
+  <link rel="stylesheet" href="dist/theme/black.css" id="theme">
+  <link rel="stylesheet" href="plugin/highlight/monokai.css">
+</head>
+<body>
+
+<div class="reveal">
+  <div class="slides">
+    <!-- Markdown Slide -->
+    <section data-markdown>
+      <textarea data-template>
+# 📊 Quarterly Earnings Report  
+**Prepared by:** Saru Monica  
+📧 24f3004510@ds.study.iitm.ac.in  
+
+---
+
+## Key Highlights
+- Revenue Growth: **+12% YoY**
+- Net Profit Margin: **15%**
+- Market Expansion in **3 new countries**
+      </textarea>
+    </section>
+
+    <!-- Animated fragments -->
+    <section>
+      <h2>Revenue Breakdown</h2>
+      <ul>
+        <li class="fragment">Retail Banking: $1.2B</li>
+        <li class="fragment">Corporate Banking: $900M</li>
+        <li class="fragment">Investment Services: $500M</li>
+      </ul>
+      <aside class="notes">
+        Explain how retail banking growth came mainly from digital channels.
+      </aside>
+    </section>
+
+    <!-- Code sample -->
+    <section>
+      <h2>Example Code</h2>
+      <pre><code class="language-python">
+def calculate_growth(current, previous):
+    return ((current - previous) / previous) * 100
+
+print(calculate_growth(112, 100))  # 12.0%
+      </code></pre>
+      <aside class="notes">
+        This snippet shows our YoY growth calculation logic.
+      </aside>
+    </section>
+
+    <!-- Math formula -->
+    <section>
+      <h2>Return on Equity (ROE)</h2>
+      <p>
+        $$ ROE = \frac{\text{Net Income}}{\text{Shareholder's Equity}} $$
+      </p>
+      <aside class="notes">
+        ROE is a key indicator for shareholder returns.
+      </aside>
+    </section>
+
+  </div>
+</div>
+
+<script src="dist/reveal.js"></script>
+<script src="plugin/markdown/markdown.js"></script>
+<script src="plugin/highlight/highlight.js"></script>
+<script src="plugin/math/math.js"></script>
+
+<script>
+  Reveal.initialize({
+    hash: true,
+    plugins: [ RevealMarkdown, RevealHighlight, RevealMath ]
+  });
+</script>
+</body>
+</html>
